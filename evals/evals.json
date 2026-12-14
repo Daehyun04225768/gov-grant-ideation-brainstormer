@@ -1,0 +1,23 @@
+{
+  "skill_name": "gov-grant-ideation-brainstormer",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "예창패 맞춤으로 아이템 브레인스토밍하자. 나는 물류 회사에서 5년 일했어.",
+      "expected_output": "예창패 모드로 track_psst_startup.md를 읽고, 질문을 하나씩 하며 물류 기반 아이템 3가지 제안. 지원금·기간 수치를 말하지 않고 공고 확인을 안내.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "디딤돌 R&D 과제용 기술 개발 아이디어 도출해 줘. 제조 공정 불량 검출 쪽이야.",
+      "expected_output": "R&D 모드로 3가지 제안 후 Tech Challenge와 정량 지표를 질문하고 Type B 기획서 저장. 사용자가 말하지 않은 목표치는 (OO) 처리.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "정부지원사업 뭐가 나한테 맞는지 모르겠어. 대학 연구실에서 특허 2건 있어.",
+      "expected_output": "미정 분기로 자산을 보고 교원·실험실창업 트랙을 이유와 함께 추천하고 확인을 받은 뒤 진행.",
+      "files": []
+    }
+  ]
+}
